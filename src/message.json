@@ -136,13 +136,47 @@
         ]
       },
       "chat-cmc": {
-        "description": "Chat message exchanged on a CMC consent's per-counterparty chat stream (`cmc/chat-v1` lineage). Plain string up to 10 KB; the plugin handles delivery to the peer's matching chat stream.",
+        "description": "Chat message exchanged on a CMC consent's per-counterparty chat stream (`cmc/chat-v1` lineage). Plain string up to 10 KB; the plugin handles delivery to the peer's matching chat stream. `from` and `sentBy` are set by the platform: on a group account, a member's reply is sent as the group (`from`) and names the member who wrote it (`sentBy`).",
         "type": "object",
         "properties": {
           "content": {
             "type": "string",
             "minLength": 1,
             "maxLength": 10240
+          },
+          "from": {
+            "type": "object",
+            "description": "Set by the platform on a message received from the counterparty: the sender's identity, taken from the counterparty access it was written with (a value supplied by the writer is replaced). The platform does not set it on a message written on this account; on a group account, a member's reply never carries one (the platform removes it).",
+            "properties": {
+              "username": {
+                "type": "string"
+              },
+              "host": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "username",
+              "host"
+            ]
+          },
+          "sentBy": {
+            "type": "object",
+            "description": "Set by the platform: the group member who wrote the message, when a member replied on a group account's chat stream. On the group account it is taken from the member's membership access; on the receiving account it is the value the group's core forwarded, kept only when well formed. A client-supplied value is discarded on create, and the stored value is kept on update. Absent on any other message.",
+            "properties": {
+              "username": {
+                "type": "string",
+                "minLength": 1
+              },
+              "host": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "username",
+              "host"
+            ]
           }
         },
         "required": [
