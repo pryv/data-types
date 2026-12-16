@@ -1,5 +1,5 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "classes": {
     "absorbed-dose-equivalent": {
       "formats": {
@@ -4757,10 +4757,10 @@
         },
         "kcal": {
           "name": {
-            "en": "Kilogram-calories",
+            "en": "Kilocalories",
             "fr": "Kilocalories"
           },
-          "symbol": "kg·cal"
+          "symbol": "kcal"
         },
         "ws": {
           "name": {

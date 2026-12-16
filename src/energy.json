@@ -72,10 +72,10 @@
         "type": "number",
         "extras": {
           "name": {
-            "en": "Kilogram-calories",
+            "en": "Kilocalories",
             "fr": "Kilocalories"
           },
-          "symbol": "kg·cal"
+          "symbol": "kcal"
         }
       },
       "ws": {
