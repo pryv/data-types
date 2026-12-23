@@ -1,5 +1,5 @@
 {
-  "version": "1.6.2",
+  "version": "1.6.3",
   "classes": {
     "absorbed-dose-equivalent": {
       "formats": {
@@ -1053,31 +1053,38 @@
       "formats": {
         "mmol-l": {
           "description": "Millimoles per liter",
-          "type": "number"
+          "type": "number",
+          "minimum": 0
         },
         "iu-l": {
           "description": "International Units per Liter",
-          "type": "number"
+          "type": "number",
+          "minimum": 0
         },
         "g-dl": {
           "description": "Grams per deciliter",
-          "type": "number"
+          "type": "number",
+          "minimum": 0
         },
         "g-l": {
           "description": "Grams per liter",
-          "type": "number"
+          "type": "number",
+          "minimum": 0
         },
         "mg-l": {
           "description": "Milligrams per liter",
-          "type": "number"
+          "type": "number",
+          "minimum": 0
         },
         "ug-l": {
           "description": "Micrograms per liter",
-          "type": "number"
+          "type": "number",
+          "minimum": 0
         },
         "mg-dl": {
           "description": "Milligrams per deciliter",
-          "type": "number"
+          "type": "number",
+          "minimum": 0
         }
       },
       "description": "The concentration of a material in a mixture or solution."
