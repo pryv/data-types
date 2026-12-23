@@ -57,11 +57,11 @@
         }
       },
       "ug-l": {
-        "description": "Microrams per liter",
+        "description": "Micrograms per liter",
         "type": "number",
         "extras": {
           "name": {
-            "en": "Micorgrams/liter",
+            "en": "Micrograms/liter",
             "fr": "Microgrammes/litre"
           },
           "symbol": "µg/L"

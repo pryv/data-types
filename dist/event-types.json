@@ -1,5 +1,5 @@
 {
-  "version": "1.6.1",
+  "version": "1.6.2",
   "classes": {
     "absorbed-dose-equivalent": {
       "formats": {
@@ -1072,7 +1072,7 @@
           "type": "number"
         },
         "ug-l": {
-          "description": "Microrams per liter",
+          "description": "Micrograms per liter",
           "type": "number"
         },
         "mg-dl": {
@@ -4462,7 +4462,7 @@
         },
         "ug-l": {
           "name": {
-            "en": "Micorgrams/liter",
+            "en": "Micrograms/liter",
             "fr": "Microgrammes/litre"
           },
           "symbol": "µg/L"
