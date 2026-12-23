@@ -4,6 +4,7 @@
       "mmol-l": {
         "description": "Millimoles per liter",
         "type": "number",
+        "minimum": 0,
         "extras": {
           "name": {
             "en": "Millimoles/liter",
@@ -15,6 +16,7 @@
       "iu-l": {
         "description": "International Units per Liter",
         "type": "number",
+        "minimum": 0,
         "extras": {
           "name": {
             "en": "International Units/liter",
@@ -26,6 +28,7 @@
       "g-dl": {
         "description": "Grams per deciliter",
         "type": "number",
+        "minimum": 0,
         "extras": {
           "name": {
             "en": "Grams/deciliter",
@@ -37,6 +40,7 @@
       "g-l": {
         "description": "Grams per liter",
         "type": "number",
+        "minimum": 0,
         "extras": {
           "name": {
             "en": "Grams/liter",
@@ -48,6 +52,7 @@
       "mg-l": {
         "description": "Milligrams per liter",
         "type": "number",
+        "minimum": 0,
         "extras": {
           "name": {
             "en": "Milligrams/liter",
@@ -59,6 +64,7 @@
       "ug-l": {
         "description": "Micrograms per liter",
         "type": "number",
+        "minimum": 0,
         "extras": {
           "name": {
             "en": "Micrograms/liter",
@@ -70,6 +76,7 @@
       "mg-dl": {
         "description": "Milligrams per deciliter",
         "type": "number",
+        "minimum": 0,
         "extras": {
           "name": {
             "en": "Milligrams/deciliter",
